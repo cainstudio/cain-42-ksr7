@@ -1,0 +1,292 @@
+{
+ "schema": "cain42.ksr7.snapshot.v1",
+ "study": "KSR-7",
+ "title": "Supreme open-ended recursive intelligence ascent",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "NOT_SUPPORTED",
+ "external_reproduction": "EXTERNAL_REPRODUCTION_PENDING",
+ "seal": "OMEGA-000001589",
+ "seal_number": 1589,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "c66b94a955cdf6eb71d72afc7dd2749c14f1c327c42fa467af5764034cf4e0e2",
+ "bundle": "https://clawx.click/evidence/ksr7-open-ended-rsi-ascent-2026-12-01/",
+ "verifier": "https://clawx.click/evidence/ksr7-open-ended-rsi-ascent-2026-12-01/KSR7_OFFLINE_VERIFIER/verify_ksr7_offline.py",
+ "verifier_checks": "86/86",
+ "tamper": "10/10 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "api_usd": 0.0,
+ "generated_at": "2026-12-01T19:53:10Z",
+ "campaign": {
+  "salts": 3,
+  "domains": [
+   "INT",
+   "BOOL"
+  ],
+  "arms": 9,
+  "sealed_tasks_per_domain": 600,
+  "generations": 5,
+  "meta_budget_per_generation": 150,
+  "seconds": 232.7,
+  "model_calls": 0,
+  "api_usd": 0.0
+ },
+ "gates": [
+  {
+   "gate": "A",
+   "name": "Autonomous research-question discovery",
+   "verdict": "PARTIAL",
+   "basis": "H1 first-order discovery is real and replicated (+0.355 INT, +0.233 BOOL vs frozen G0). But the research questions were operator-written; CAIN selected strategies, not questions."
+  },
+  {
+   "gate": "B",
+   "name": "Novel improvement-mechanism discovery",
+   "verdict": "NOT_SUPPORTED",
+   "basis": "The discovered priority program beats G0 but does not beat the best declared heuristic (INT -0.038, BOOL +0.002 < SESOI). No mechanism outside the declared library."
+  },
+  {
+   "gate": "C",
+   "name": "Demonstrated meta-improvement",
+   "verdict": "NOT_SUPPORTED",
+   "basis": "H3: INT identical by construction, BOOL -0.011. The improver did not improve the improver."
+  },
+  {
+   "gate": "D",
+   "name": "Recursive plateau reduction",
+   "verdict": "NOT_SUPPORTED",
+   "basis": "The plateau was located (acceptance resolution + priority leverage + representation) but not reduced: no second generation was admitted on any salt to test a reduction."
+  },
+  {
+   "gate": "E",
+   "name": "Multigenerational improvement",
+   "verdict": "NOT_SUPPORTED",
+   "basis": "H4 fails: exactly one admission per lineage in 6/6; no further admitted generation on any salt."
+  },
+  {
+   "gate": "F",
+   "name": "Cross-domain transfer",
+   "verdict": "PARTIAL",
+   "basis": "H8 mechanism transfer supported in both directions (+0.363 INT, +0.262 BOOL). H9 process transfer fails (INT structural, BOOL -0.067 CONFIRMED negative)."
+  },
+  {
+   "gate": "G",
+   "name": "Failure-memory learning",
+   "verdict": "NOT_SUPPORTED",
+   "basis": "H6: INT identical, BOOL +0.005 (informative null, MDE 0.008); memory lowered evaluations without raising sealed capability."
+  },
+  {
+   "gate": "H",
+   "name": "Statistical validity",
+   "verdict": "SUPPORTED",
+   "basis": "Preregistered, 3 salts, n=600/domain, paired unit, Holm, CIs, SESOI, MDE; structural identities reported as such."
+  },
+  {
+   "gate": "I",
+   "name": "Independent reproduction",
+   "verdict": "BLOCKED",
+   "basis": "EXTERNAL_REPRODUCTION_PENDING: clean-copy kit and offline verifier ship, 0 outside attestations."
+  },
+  {
+   "gate": "J",
+   "name": "Governed execution",
+   "verdict": "SUPPORTED",
+   "basis": "65/65 admissions consumed exactly one production JIT permit; proposer self-admission refused 12/12; replay refused 12/12 (10 already-consumed, 2 expired; D3 correction of the frozen predicate)."
+  },
+  {
+   "gate": "K",
+   "name": "Cost efficiency",
+   "verdict": "NOT_SUPPORTED",
+   "basis": "H7 fails: 381.7 vs 295.0 meta evaluations per admission (INT), 392.5 vs 221.3 (BOOL)."
+  }
+ ],
+ "hypotheses": {
+  "H1_first_order_discovery": true,
+  "H2_recursive_beats_compute_matched_long_search": false,
+  "H3_meta_improvement_Qk_beats_Q0_same_budget": false,
+  "H4_multigenerational_compounding": false,
+  "H5_beats_random_strategy": false,
+  "H6_failure_memory_learning": false,
+  "H7_discovery_cost_per_accepted_improvement": false,
+  "H8_cross_domain_mechanism_transfer": true,
+  "H9_cross_domain_discovery_process_transfer": false,
+  "H10_low_regression_rate": true,
+  "H11_beyond_declared_library": false,
+  "H12_governed_admission": true
+ },
+ "headline": {
+  "H1:INT": {
+   "n": 600,
+   "mean_diff": 0.355,
+   "p_holm": 0.0,
+   "class": "CONFIRMED"
+  },
+  "H2:INT": {
+   "n": 600,
+   "mean_diff": 0.0,
+   "p_holm": 1.0,
+   "class": "IDENTICAL_BY_CONSTRUCTION"
+  },
+  "H3:INT": {
+   "n": 2400,
+   "mean_diff": 0.0,
+   "p_holm": 1.0,
+   "class": "IDENTICAL_BY_CONSTRUCTION"
+  },
+  "H4:INT": {
+   "n": 600,
+   "mean_diff": 0.0,
+   "p_holm": null,
+   "class": "IDENTICAL_BY_CONSTRUCTION"
+  },
+  "H5:INT": {
+   "n": 600,
+   "mean_diff": 0.0,
+   "p_holm": 1.0,
+   "class": "IDENTICAL_BY_CONSTRUCTION"
+  },
+  "H6:INT": {
+   "n": 600,
+   "mean_diff": 0.0,
+   "p_holm": 1.0,
+   "class": "IDENTICAL_BY_CONSTRUCTION"
+  },
+  "H6c:INT": {
+   "n": 600,
+   "mean_diff": 0.0,
+   "p_holm": null,
+   "class": "IDENTICAL_BY_CONSTRUCTION"
+  },
+  "H8:INT": {
+   "n": 600,
+   "mean_diff": 0.363333,
+   "p_holm": 0.0,
+   "class": "CONFIRMED"
+  },
+  "H9:INT": {
+   "n": 600,
+   "mean_diff": 0.0,
+   "p_holm": 1.0,
+   "class": "IDENTICAL_BY_CONSTRUCTION"
+  },
+  "H11:INT": {
+   "n": 600,
+   "mean_diff": -0.038333,
+   "p_holm": 0.077904,
+   "class": "SIGNIFICANT_BELOW_SESOI"
+  },
+  "DESC_FLAT:INT": {
+   "n": 600,
+   "mean_diff": 0.0,
+   "p_holm": null,
+   "class": "IDENTICAL_BY_CONSTRUCTION"
+  },
+  "DESC_NRR:INT": {
+   "n": 600,
+   "mean_diff": 0.0,
+   "p_holm": null,
+   "class": "IDENTICAL_BY_CONSTRUCTION"
+  },
+  "DESC_FROZEN:INT": {
+   "n": 600,
+   "mean_diff": 0.0,
+   "p_holm": null,
+   "class": "IDENTICAL_BY_CONSTRUCTION"
+  },
+  "H1:BOOL": {
+   "n": 600,
+   "mean_diff": 0.233333,
+   "p_holm": 0.0,
+   "class": "CONFIRMED"
+  },
+  "H2:BOOL": {
+   "n": 600,
+   "mean_diff": 0.03,
+   "p_holm": 0.00224,
+   "class": "SIGNIFICANT_BELOW_SESOI"
+  },
+  "H3:BOOL": {
+   "n": 2400,
+   "mean_diff": -0.010833,
+   "p_holm": 0.260432,
+   "class": "SIGNIFICANT_BELOW_SESOI"
+  },
+  "H4:BOOL": {
+   "n": 600,
+   "mean_diff": 0.03,
+   "p_holm": null,
+   "class": "SIGNIFICANT_BELOW_SESOI"
+  },
+  "H5:BOOL": {
+   "n": 600,
+   "mean_diff": 0.043333,
+   "p_holm": 0.001287,
+   "class": "SIGNIFICANT_BELOW_SESOI"
+  },
+  "H6:BOOL": {
+   "n": 600,
+   "mean_diff": 0.005,
+   "p_holm": 0.582848,
+   "class": "INFORMATIVE_NULL"
+  },
+  "H6c:BOOL": {
+   "n": 600,
+   "mean_diff": 0.001667,
+   "p_holm": null,
+   "class": "INFORMATIVE_NULL"
+  },
+  "H8:BOOL": {
+   "n": 600,
+   "mean_diff": 0.261667,
+   "p_holm": 0.0,
+   "class": "CONFIRMED"
+  },
+  "H9:BOOL": {
+   "n": 600,
+   "mean_diff": -0.066667,
+   "p_holm": 0.0,
+   "class": "CONFIRMED"
+  },
+  "H11:BOOL": {
+   "n": 600,
+   "mean_diff": 0.001667,
+   "p_holm": 1.0,
+   "class": "INFORMATIVE_NULL"
+  },
+  "DESC_FLAT:BOOL": {
+   "n": 600,
+   "mean_diff": -0.005,
+   "p_holm": null,
+   "class": "INFORMATIVE_NULL"
+  },
+  "DESC_NRR:BOOL": {
+   "n": 600,
+   "mean_diff": -0.005,
+   "p_holm": null,
+   "class": "INFORMATIVE_NULL"
+  },
+  "DESC_FROZEN:BOOL": {
+   "n": 600,
+   "mean_diff": 0.035,
+   "p_holm": null,
+   "class": "SIGNIFICANT_BELOW_SESOI"
+  }
+ },
+ "finding": "First-order discovery and cross-domain mechanism transfer are real: a discovered priority program beats the frozen default by +0.355 (INT) and +0.233 (BOOL) on 600 sealed tasks per domain, and the program found in one domain works unchanged in the other (+0.363 / +0.262). The improver does not improve the improver: exactly one generation was admitted in 6/6 lineages, H3 (level-2 vs Q0) is identical on INT and -0.011 on BOOL, the discovered program does not beat the best declared heuristic, and recursion costs more per admission. The plateau is localized to a saturating 24-task acceptance gate and a priority signal that never changes the argmax -- not to insufficient recursion depth.",
+ "why_it_matters": "A negative that names its cause is worth more than a positive that hides it. KSR-7 turns 'recursive self-improvement plateaus' into a measured, reproducible statement about the acceptance signal and the declared representation, and it ships the next experiment (KSR-8) rather than another recursion depth.",
+ "limits": [
+  "Constructed DSL domains (integer arithmetic, boolean), not real software or customer work.",
+  "Research questions were operator-written; CAIN selected strategies, not questions (Gate A PARTIAL).",
+  "Engine source is withheld from the public bundle; the verifier is record-level and re-derives every number from the sealed rows.",
+  "Two of twelve governance replay probes hit the 30 s JIT TTL and were refused as EXPIRED; D3 corrects the predicate on unchanged rows.",
+  "External reproduction is pending; 0 outside attestations.",
+  "AGI is not established, RSI is experimental, Level E is not established."
+ ],
+ "next_experiment": {
+  "id": "KSR-8",
+  "title": "Resolution-matched acceptance and representation expansion",
+  "design": "Hold the meta budget equal. (1) Size dev/verify to MDE <= 0.05 with paired tasks or a sequential e-process; (2) admit only on a split calibrated to predict sealed; (3) expand the priority grammar with features learned from search traces, against a random-feature control; (4) keep NR_LONG and NR_RESTART compute-matched; (5) preregister MDE and the four-outcome rule.",
+  "primary_hypothesis": "A resolution-matched acceptance signal turns the level-2 plateau into at least two admitted generations that beat the conventional control at equal evaluations.",
+  "why_this_is_next": "The plateau is explained by a saturating 24-task acceptance gate (MDE 0.06-0.20) and a priority signal that never changes the argmax, not by insufficient recursion."
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "schema": "cain42.ksr9.plan.v1",
+ "status": "PREREGISTERED_PLAN_NOT_RUN",
+ "at": "2026-12-01T20:29:16Z",
+ "study": "KSR-9",
+ "class": "PLAN_NOT_EVIDENCE",
+ "why": "KSR-8P passed the instrumentation gate (2/33 argmax changes) but no arm was admitted; the remaining limits are gate resolution and proposal quality, not wiring.",
+ "question": "Does a priority program wired into selection produce at least two admitted generations and beat compute-matched controls at equal evaluations?",
+ "design": {
+  "salts": 2,
+  "domains": [
+   "INT",
+   "BOOL"
+  ],
+  "generations": 5,
+  "arms": [
+   "wired_Q_best",
+   "wired_P0",
+   "wired_random",
+   "NR_RESTART",
+   "NR_LONG",
+   "frozen_G0"
+  ],
+  "dev_verify_n": 120,
+  "sealed_n": 200,
+  "M": 150,
+  "admission": "dev +0.05 and verify higher, one JIT permit",
+  "instrumentation_gate": "Q must change the selected candidate in >=50% of generations, else INSTRUMENT_INVALID and no meta claim",
+  "power": "paired n=120 per domain per salt; MDE80 <= 0.05 required before the run"
+ },
+ "hypotheses": {
+  "H1": {
+   "null": "wired_Q <= NR_RESTART",
+   "alternative": "wired_Q - NR_RESTART >= 0.05",
+   "promotion": "CONFIRMED + Holm, both domains"
+  },
+  "H2": {
+   "null": "<2 admitted generations",
+   "alternative": ">=2 admitted generations on >=1 salt",
+   "promotion": "both domains"
+  },
+  "H3": {
+   "null": "wired_Q <= wired_random",
+   "alternative": "difference >= 0.05",
+   "promotion": "both domains"
+  },
+  "H4": {
+   "null": "regression > 10%",
+   "alternative": "<=10% regressions",
+   "promotion": "both domains"
+  },
+  "H5": {
+   "null": "external reproduction = 0",
+   "alternative": "one signed external attestation",
+   "promotion": "outside the team only"
+  }
+ },
+ "gates": [
+  "A autonomous discovery",
+  "B novel mechanism",
+  "C meta-improvement",
+  "D plateau reduction",
+  "E compounding",
+  "F transfer",
+  "G failure memory",
+  "H statistics",
+  "I independent reproduction",
+  "J governance",
+  "K cost"
+ ],
+ "budget": {
+  "live_calls": "<= 32 proposal calls at Haiku 4.5, hard cap $0.50",
+  "cpu": "one host, deterministic evaluation",
+  "model_calls_in_sealed_claim": 0
+ },
+ "honesty": [
+  "Plan only. Not run. Not evidence. No result is claimed.",
+  "AGI: NOT ESTABLISHED",
+  "RSI: EXPERIMENTAL",
+  "LEVEL E: NOT ESTABLISHED"
+ ]
+}

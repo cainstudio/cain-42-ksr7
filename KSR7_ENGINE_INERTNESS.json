@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.ksr7.instrument-invalidity.v1",
+ "at": "2026-12-01T20:21:36Z",
+ "study": "KSR-7",
+ "class": "SELF-CORRECTION_ADDENDUM_NOT_SEALED",
+ "finding": "The meta-priority program Q cannot change the selected candidate by construction. `meta_search` uses Q only to order pool expansion; `choose()` selects the top five by pilot score and then by dev score, and never reads Q. Therefore H2/H3/H5/H6/H9 are inert instruments: their nulls are not evidence of a plateau, they are evidence that the experiment had no channel from Q to the decision.",
+ "source_evidence": {
+  "choose": "cain/ksr7/run.py: top = sorted(cands, key=lambda r: (-r[\"pilot\"], -r[\"pilot_best\"], psize(r[\"p\"])))[:CFG[\"TOPC\"]]; q is not an argument",
+  "meta_search": "cain/ksr7/engine.py: peval(q, mf) only sets the order of `pool`; `out` contains every evaluated candidate",
+  "consequence": "with the same M, the evaluated set and its pilot ranking are invariant to Q"
+ },
+ "empirical_confirmation": {
+  "programs_tested": 33,
+  "argmax_changes": 0,
+  "distinct_candidates": 1,
+  "candidate": "f2",
+  "sealed_mean_all_arms": 0.735,
+  "sources": [
+   "16 live model proposals",
+   "16 random programs",
+   "frozen default P0"
+  ],
+  "pilot": "artifacts/ksr7/KSR7P_RESULT.json"
+ },
+ "reclassification": {
+  "H1_first_order": "VALID \u2014 the object search and sealed evaluation are unchanged",
+  "H8_mechanism_transfer": "VALID \u2014 the final program is evaluated cross-domain",
+  "H2_H3_H5_H6_H9": "INSTRUMENT_INVALID \u2014 no causal path from Q to the selected candidate",
+  "H4_compounding": "VALID AS EXECUTED (only one admission), but it cannot separate a real plateau from an inert meta-level",
+  "gate_C": "INCONCLUSIVE (instrument), not evidence against meta-improvement",
+  "gate_D": "INCONCLUSIVE (instrument), not evidence of a fundamental plateau",
+  "gate_B": "NOT_SUPPORTED remains for 'beyond the declared library' (H11 compares the produced program with the best declared heuristic)"
+ },
+ "what_still_stands": [
+  "first-order +0.355 INT / +0.233 BOOL",
+  "mechanism transfer +0.363 / +0.262",
+  "65/65 governed admissions",
+  "the acceptance-signal saturation (dev 0.875 vs sealed 0.762) is a separate, valid observation"
+ ],
+ "next": "KSR-8 must first pass an instrumentation gate: Q must change the selected candidate in a pre-specified fraction of generations, or the meta-level test is not run at all."
+}

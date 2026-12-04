@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.ksr7.live-critique.v1",
+ "study": "KSR-7",
+ "model": "claude-haiku-4-5-20251001",
+ "at": "2026-12-01T20:09:11Z",
+ "seconds": 5.38,
+ "input_tokens": 570,
+ "output_tokens": 364,
+ "estimated_usd": 0.00239,
+ "cap_usd": 0.05,
+ "prompt_sha256": "396d6bcaced8b4bac027c7a783c76af828b0c9da7018eab066580baae9149bc3",
+ "response_sha256": "08cdccbf8c820ac9bdc34807f905a13b4786aafd4bfc86c454094f99bd63302d",
+ "class": "MODEL_COMMENTARY_NOT_EVIDENCE_NOT_EXTERNAL_REVIEW",
+ "response": "1. The 0.113-point gap between dev (0.875) and sealed (0.762) on INT at generation 1, paired with an MDE of 0.06\u20130.20 for a claimed 0.05 effect on the 24-task gate, means the discovery signal is within or barely outside noise floor. The sealed validation may be detecting operator-written question artifacts rather than genuine mechanism transfer. This directly undermines the cross-domain +0.363 INT claim.\n\n2. Gates A, B, C, D, E, G, K are NOT_SUPPORTED or PARTIAL, and I is BLOCKED. The engine source is withheld, domains are operator-constructed, and zero external attestations exist. This combination prevents independent verification of whether the discovery procedure or the task construction itself drove the gains. You cannot rule out that the recursive strategy simply exploited idiosyncrasies in how the operator phrased the 600 paired tasks.\n\n3. Run INT and BOOL discovery on three sealed domains written by independent external operators (not KSR-7 authors), using the same recursive strategy, with a control arm running only random search under identical compute budget (381.7 meta-evals for INT). If cross-domain transfer is real, the effect should replicate with unknown-operator domains and persist against a true random baseline. The current comparison (recursive vs restarted strategy, same budget) does not isolate discovery quality from search strategy choice.\n\n4. KSR-7 must NOT claim: \"The recursive strategy generalizes beyond constructed domains because H3 shows identical INT performance on the restarted strategy under the same budget.\""
+}
